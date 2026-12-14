@@ -1,0 +1,15 @@
+full_node_config:
+  rpc_url: https://sauron-rpc.beta.infra.pocket.network
+  grpc_config:
+    host_port: sauron-grpc.beta.infra.pocket.network:443
+    insecure: false
+gateway_config:
+  gateway_mode: centralized
+  gateway_address: "pokt1avyjwcu5m59ww0l4qhw9xwyvwyg87ds30lnfgq"
+  gateway_private_key_hex: "REPLACE_WITH_YOUR_64_CHAR_HEX_PRIVATE_KEY"
+  owned_apps_addresses:
+    - "pokt18cr6u6aw5cyce6fhkvlmpsqmsrl5rk9mt0hxrh"
+  services:
+    - id: pnf-anvil
+      type: evm
+      rpc_types: [json_rpc]
